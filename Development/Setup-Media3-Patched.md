@@ -47,7 +47,7 @@ The patched Media3 library provides:
 
 After cloning, build FadCam:
 ```bash
-./gradlew assembleDefaultDebug
+./gradlew assembleDefaultDebug installDefaultDebug
 ```
 
 If you see warnings about Media3 not found, check your path configuration.
