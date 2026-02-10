@@ -102,4 +102,4 @@ FaditorProject
 ---
 
 ## Referenced Document
-- See [[FADITOR_MINI_PLAN]] for complete tech stack and phase roadmap.
+- Full details: See the main repo file `FADITOR_MINI_PLAN.md` for complete tech stack and phase roadmap.

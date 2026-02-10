@@ -47,9 +47,3 @@ Camera → GLRecordingPipeline → FragmentedMp4Muxer → Callback
 - `RemoteStreamManager.java` - Fragment buffer & HLS state
 - `LiveM3U8Server.java` - HTTP endpoint for streaming
 - `GLRecordingPipeline.java` - Camera → Muxer integration
-
-## Setup & Testing
-
-See [Testing-Guide.md](Testing-Guide.md) for how to test the stream.
-
-For development setup, see [Development/Setup-Media3-Patched.md](../Development/Setup-Media3-Patched.md).
