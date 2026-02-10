@@ -12,14 +12,14 @@ Welcome to the FadCam project wiki! This is the central hub for documentation, g
 - [[Feature-Badge-System]] - How the in-app "NEW" badges work.
 
 ### Video Recording
-- [[DUAL_CAMERA_ARCHITECTURE]] - Overview of the dual camera recording system.
+- [Dual Camera Architecture](Video-recording/DUAL_CAMERA_ARCHITECTURE) - Overview of the dual camera recording system.
 
 ### Streaming
-- [[Streaming-Architecture]] - Overview of the streaming system.
-- [[Streaming-Testing-Guide]] - How to test streaming features.
+- [[Architecture]] - Overview of the streaming system.
+- [[Testing Guide]] - How to test streaming features.
 
 ### Faditor Mini
-- [[Faditor-mini-ARCHITECTURE]] - High-level architecture of the Faditor Mini video editor.
+- [Architecture](Faditor-mini/ARCHITECTURE) - High-level architecture of the Faditor Mini video editor.
 
 ## Contributing
 - Docs are a work in progress. Feel free to suggest additions or improvements via issues/PRs.
