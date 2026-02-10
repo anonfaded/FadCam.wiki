@@ -15,6 +15,9 @@ Welcome to the FadCam project wiki! This is the central hub for documentation, g
 - [[Architecture]] - Overview of the streaming system.
 - [[Testing Guide]] - How to test streaming features.
 
+### Faditor Mini
+- [[Architecture Overview]] - High-level architecture of the Faditor Mini video editor.
+
 ## Contributing
 - Docs are a work in progress. Feel free to suggest additions or improvements via issues/PRs.
 - For code contributions, see the main repo README.
